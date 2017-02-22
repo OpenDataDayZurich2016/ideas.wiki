@@ -4,7 +4,7 @@
 | 09:30 - 10:00  | Team formation: Work on projects in teams of 2 - 4 persons.  | 
 | 10:00 - 13.00 | Start hacking! | 
 | 13:00 - 13:30 | Lunch time | 
-| 13:30 - 17:00 | More hacking! For inspiration, come to the talk sessions that will take place in parallel in KO2-F-150.  | 
+| 13:30 - 17:00 | More hacking! For inspiration, come to the presentations that will take place in parallel in KO2-F-150 (details below).  | 
 | 17:00 - 18:00 |  Results session and Apéro. Share your results and see what others worked on, while enjoying snacks and drinks. |
 
 
