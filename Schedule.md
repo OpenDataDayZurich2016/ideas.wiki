@@ -5,6 +5,7 @@
 
 | Time          | Title         | Presenter  |
 | ------------- | ------------- | ---------- |
+| 13:30 | School of Data Expedition at MuDA | Oleg Lavrovsky |
 | 13:45 | Georeferenzierte Visualisierung der Betriebsqualität (VBZ) im Stadtnetz Zürich | Christoph Baur |
 | 14:00 | How links can make your open data even greater  | Cristina Sarasua |
 | 14:30 | Data driven pocket apps to enhance urban design and mobility | Quim Vilar|
